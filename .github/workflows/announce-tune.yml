@@ -61,13 +61,13 @@ jobs:
               embeds: [{
                 author: { name: 'AVX Tune', icon_url: 'https://avxsimulations.com/assets/avx-mark.png' },
                 title: `Version ${ver} is now available`,
-                url: 'https://avxsimulations.com/download.html?product=tune',
+                url: 'https://avxsimulations.com/download?product=tune',
                 description: body || 'A new update is rolling out now.',
                 color: parseInt('F59E0B', 16),
                 thumbnail: { url: 'https://avxsimulations.com/assets/avx-mark.png' },
                 fields: [{
                   name: 'How to update',
-                  value: "Automatic: the app updates in the background and applies next time you restart. Fresh install? **[Download the latest](https://avxsimulations.com/download.html?product=tune)**",
+                  value: "Automatic: the app updates in the background and applies next time you restart. Fresh install? **[Download the latest](https://avxsimulations.com/download?product=tune)**",
                 }],
                 footer: { text: 'AVX Tune · avxsimulations.com', icon_url: 'https://avxsimulations.com/assets/avx-mark.png' },
                 timestamp: r.published_at || new Date().toISOString(),
